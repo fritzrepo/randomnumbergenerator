@@ -3,5 +3,9 @@
   <Folder Name="/Test/Logic/">
     <Project Path="Test/Logic/TestLogic.csproj" />
   </Folder>
+  <Folder Name="/Ui/" />
+  <Folder Name="/Ui/Avalonia/">
+    <Project Path="Ui/Avalonia/RandomNumberGenerator.csproj" />
+  </Folder>
   <Project Path="Logic/Logic.csproj" />
 </Solution>
