@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Test/" />
+  <Folder Name="/Test/Logic/">
+    <Project Path="Test/Logic/TestLogic.csproj" />
+  </Folder>
+  <Project Path="Logic/Logic.csproj" />
+</Solution>
